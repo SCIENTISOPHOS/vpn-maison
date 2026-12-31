@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1e2630" media="(prefers-color-scheme: dark)">
+<title>VPN Maison</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.json">
+<link rel="stylesheet" href="/style.css">
+<script src="/filtrage.js" defer></script>
+<script src="/app.js" defer></script>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11.5 12 5l8 6.5M6.5 10v9h11v-9"/></symbol>
+  <symbol id="i-devices" viewBox="0 0 24 24"><path d="M3.5 5.5h13v9h-13zM2 18h10M15.5 10.5h5v9h-5z"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 5h16l-6 7.2V19l-4-2.2v-4.6z"/></symbol>
+  <symbol id="i-family" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3.5 19c0-3.2 2.4-5.4 5.5-5.4s5.5 2.2 5.5 5.4z"/><circle cx="17" cy="11" r="2.2"/><path d="M17 15.4c2.2 0 3.8 1.5 3.8 3.6h-3.3"/></symbol>
+  <symbol id="i-more" viewBox="0 0 24 24"><path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3.4"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><path d="M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3M12 14.5v2"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 12h3M11 12h9M4 17h9M17 17h3"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="15" cy="17" r="2"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><path d="M5 5h6.2c.5 0 .8.4.8.8V20c0-.7-.6-1.2-1.2-1.2H5zM19 5h-6.2c-.5 0-.8.4-.8.8V20c0-.7.6-1.2 1.2-1.2H19z"/></symbol>
+</svg>
+<a class="skip" href="#page">Aller au contenu</a>
+<div id="app"><p class="loading">Chargement…</p></div>
+<noscript><p class="loading">Cette page a besoin de JavaScript.</p></noscript>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+<div id="toast" role="status"></div>
+</body>
+</html>

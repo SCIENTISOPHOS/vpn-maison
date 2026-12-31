@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+
+# Jamais publiés : clés, configurations d'appareils, sauvegardes, réglages personnels
+*.key
+*.conf
+*.gpg
+*.pem
+*.crt
+*.mobileconfig
+state.json
+duckdns.env
+mes-reglages.env
